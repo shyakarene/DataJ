@@ -1,1 +1,1 @@
-[![GitHub release](https://shields.io)](https://github.com)
+[View all releases](https://github.com/shyakarene/DataJ)
